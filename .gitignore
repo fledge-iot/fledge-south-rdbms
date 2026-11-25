@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.venv/
+venv/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Packaging output
+.ci/
+build-out/
+
+# Local watermark state files (should never be committed)
+*.watermark.json

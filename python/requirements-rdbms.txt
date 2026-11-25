@@ -1,0 +1,8 @@
+# Runtime Python dependencies for fledge-south-rdbms. The package build pins
+# these and the package postinst installs them.
+# MSSQL via pyodbc + Microsoft ODBC Driver 18 (installed by requirements.sh).
+pyodbc>=5.1,<6
+
+# source_timezone handling needs zoneinfo, which is stdlib only from 3.9.
+# On Python 3.9 and newer this is a no-op.
+backports.zoneinfo>=0.2.1; python_version < "3.9"

@@ -1,0 +1,23 @@
+Third-party software used by fledge-south-rdbms
+===============================================
+
+fledge-south-rdbms is licensed under the Apache License 2.0 (see LICENSE).
+Copyright (c) 2026 Industrial Intelligence Group, LLC.
+
+Python packages installed with the plugin (python/requirements-rdbms.txt)
+--------------------------------------------------------------------------
+  pyodbc               MIT-style licence       https://github.com/mkleehammer/pyodbc
+  backports.zoneinfo   Apache License 2.0      https://github.com/pganssle/zoneinfo
+                       (installed only on Python 3.8)
+
+Each package is installed unmodified from PyPI, and its licence text ships in
+its own distribution metadata.
+
+System components installed separately by requirements.sh (not bundled)
+-----------------------------------------------------------------------
+  unixODBC             LGPL-2.1+               https://www.unixodbc.org
+  Microsoft ODBC Driver 18 for SQL Server (msodbcsql18)
+                       Microsoft software licence terms (EULA), accepted by the
+                       person who runs requirements.sh. It is downloaded from
+                       Microsoft's package repository and is not redistributed
+                       with this plugin.

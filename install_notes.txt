@@ -1,0 +1,1 @@
+NOTE: this plugin needs the Microsoft ODBC Driver 18 for SQL Server, which is not a Debian dependency of this package (it lives in Microsoft's own apt repository and carries a EULA). On Debian or Ubuntu, run requirements.sh from the fledge-south-rdbms repository once per host to install unixODBC and msodbcsql18 (18.3.3.1 or later) before configuring a south service.

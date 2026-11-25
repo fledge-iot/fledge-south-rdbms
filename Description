@@ -1,0 +1,1 @@
+Fledge south plugin: RDBMS - polls a relational database with a user-authored SQL query and converts result rows into Fledge readings (Microsoft SQL Server).

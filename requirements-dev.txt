@@ -1,0 +1,8 @@
+# pytest 9 requires Python 3.10+. The 3.9 leg uses 8.4, the last release that
+# supports it; the pytest 9.0.3 tmpdir fix is not available there (test-only).
+pytest>=9.0.3,<10; python_version >= "3.10"
+pytest>=8.4,<9; python_version < "3.10"
+pytest-cov>=6.0
+
+# Mirrors python/requirements-rdbms.txt so the tz code path matches on older Pythons.
+backports.zoneinfo>=0.2.1; python_version < "3.9"
